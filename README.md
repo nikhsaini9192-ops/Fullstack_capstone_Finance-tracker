@@ -2,8 +2,8 @@
 
 Full Stack Capstone (Theme 5) built with the MERN stack: MongoDB, Express, React (Vite), Node.js.
 
-- Live frontend: `<paste your Vercel URL>`
-- Live backend API: `<paste your Render URL>`
+- Live frontend: `https://finance-tracker-nine-bice-77.vercel.app/transactions`
+- Live backend API: `https://fullstack-capstone-finance-tracker.onrender.com/`
 
 ## Features
 **Required:** register / login / logout (JWT), add-edit-delete transactions, income & expense categories, monthly budgets, analytics charts, transaction history with search, filters, pagination and reports.
